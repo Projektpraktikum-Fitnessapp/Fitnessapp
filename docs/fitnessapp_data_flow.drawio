@@ -1,0 +1,60 @@
+<mxfile host="65bd71144e">
+    <diagram id="yBlVIo1MnldYlVgiCxl0" name="Page-1">
+        <mxGraphModel dx="763" dy="547" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Datenbank" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="670" as="geometry"/>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="API" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="475" as="geometry"/>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Frontend" vertex="1">
+                    <mxGeometry height="60" width="120" x="260" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="External AI-API" vertex="1">
+                    <mxGeometry height="60" width="120" x="495" y="475" as="geometry"/>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-5" edge="1" parent="1" source="6DEgGdPN-M-QeGUCEefE-1" style="endArrow=classic;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="6DEgGdPN-M-QeGUCEefE-2" value="Response">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="325" y="600" as="sourcePoint"/>
+                        <mxPoint x="375" y="550" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-7" edge="1" parent="1" source="6DEgGdPN-M-QeGUCEefE-2" style="endArrow=classic;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="6DEgGdPN-M-QeGUCEefE-3" value="HTTP Response">
+                    <mxGeometry height="50" relative="1" width="50" x="-0.037" y="-20" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="305" y="550" as="sourcePoint"/>
+                        <mxPoint x="355" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-8" edge="1" parent="1" source="6DEgGdPN-M-QeGUCEefE-3" style="endArrow=classic;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="6DEgGdPN-M-QeGUCEefE-2" value="HTTP Request&amp;nbsp;">
+                    <mxGeometry height="50" relative="1" width="50" x="0.037" y="-10" as="geometry">
+                        <mxPoint as="offset"/>
+                        <mxPoint x="305" y="550" as="sourcePoint"/>
+                        <mxPoint x="355" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-9" edge="1" parent="1" source="6DEgGdPN-M-QeGUCEefE-2" style="endArrow=classic;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="6DEgGdPN-M-QeGUCEefE-1" value="Request">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="305" y="550" as="sourcePoint"/>
+                        <mxPoint x="355" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-11" edge="1" parent="1" source="6DEgGdPN-M-QeGUCEefE-2" style="endArrow=classic;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="6DEgGdPN-M-QeGUCEefE-4" value="Request">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="385" y="570" as="sourcePoint"/>
+                        <mxPoint x="435" y="520" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="6DEgGdPN-M-QeGUCEefE-12" edge="1" parent="1" source="6DEgGdPN-M-QeGUCEefE-4" style="endArrow=classic;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="6DEgGdPN-M-QeGUCEefE-2" value="Response">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="385" y="570" as="sourcePoint"/>
+                        <mxPoint x="435" y="520" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
